@@ -1,0 +1,9 @@
+# Secrets and live state never enter the repo.
+secrets/
+*.key
+agent.json
+state.json
+.env
+__pycache__/
+*.pyc
+output/
